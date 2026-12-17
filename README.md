@@ -13,7 +13,7 @@ This library is part of the NGXUI ecosystem. View all available components at [h
 * Native WebGL, GPU-accelerated lightning/electricity animation.
 * Highly customizable via Inputs: hue, speed, offset, intensity, size, etc.
 * Fully responsive, resizes to fit container.
-* Standalone Angular 20, SSR-safe, zone-free, signal-based.
+* Standalone Angular 22, SSR-safe, zone-free, signal-based.
 * Pauses animation when not in view (IntersectionObserver).
 * Zero dependencies.
 
